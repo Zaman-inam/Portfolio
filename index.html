@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Zaman Inam — B.Tech Computer Science and Engineering student (3rd Semester) at REVA University." />
+  <title>Zaman Inam | CSE Student &amp; Aspiring Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <button type="button" class="skip-link" data-scroll-target="main-content">Skip to content</button>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <button type="button" class="brand" data-scroll-target="top" aria-label="Zaman Inam Home">
+        <span class="brand-mark" aria-hidden="true">ZI</span>
+        <span class="brand-text">Zaman Inam</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <button type="button" class="nav-link" data-scroll-target="about">About</button>
+        <button type="button" class="nav-link" data-scroll-target="activities">Activities</button>
+        <button type="button" class="nav-link" data-scroll-target="skills">Skills</button>
+        <button type="button" class="nav-link" data-scroll-target="goals">Goals</button>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero / Personal Information -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Learning &amp; Future Internships</span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">
+            Hi, I&rsquo;m <span class="accent-text">Zaman Inam</span>.
+          </h1>
+
+          <p class="hero-subtitle">
+            B.Tech &ndash; Computer Science and Engineering student building a strong foundation in programming, web development, and algorithmic problem-solving.
+          </p>
+
+          <div class="hero-cta">
+            <button type="button" class="btn btn-primary" data-scroll-target="activities">Explore Academic Activities</button>
+            <button type="button" class="btn btn-secondary" data-scroll-target="skills">View Technical Skills</button>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Academic Profile Summary">
+          <div class="profile-card-header">
+            <div class="avatar" aria-hidden="true">ZI</div>
+            <div>
+              <h2 class="profile-name">Zaman Inam</h2>
+              <p class="profile-role">CSE Undergraduate</p>
+            </div>
+          </div>
+
+          <dl class="profile-meta">
+            <div class="meta-row">
+              <dt>Course</dt>
+              <dd>B.Tech &ndash; Computer Science and Engineering</dd>
+            </div>
+            <div class="meta-row">
+              <dt>Semester</dt>
+              <dd>3rd Semester</dd>
+            </div>
+            <div class="meta-row">
+              <dt>University</dt>
+              <dd>REVA University</dd>
+            </div>
+            <div class="meta-row">
+              <dt>Core Focus</dt>
+              <dd>DSA, Web Development &amp; Git Workflows</dd>
+            </div>
+          </dl>
+
+          <div class="profile-footer">
+            <span class="mono-tag">~/zaman-inam/portfolio</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="section section-alt" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">01 / Profile</p>
+          <h2 id="about-heading" class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-card">
+            <p class="about-lead">
+              I am a Computer Science and Engineering student interested in programming, web development, and emerging technologies.
+            </p>
+            <p class="about-body">
+              I enjoy learning new technical skills, solving programming problems, and developing practical projects. I am currently strengthening my knowledge of Java, C, Python, HTML, and CSS while improving my problem-solving abilities.
+            </p>
+          </div>
+
+          <div class="highlights-grid" aria-label="Current Focus Areas">
+            <div class="highlight-item">
+              <span class="highlight-num">03</span>
+              <span class="highlight-label">Core Languages</span>
+              <span class="highlight-sub">C, Java &amp; Python</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-num">04</span>
+              <span class="highlight-label">Academic Activities</span>
+              <span class="highlight-sub">Git, Collaboration &amp; DSA</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-num">3rd</span>
+              <span class="highlight-label">Semester B.Tech</span>
+              <span class="highlight-sub">REVA University</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Activities and Projects -->
+    <section id="activities" class="section" aria-labelledby="activities-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">02 / Experience &amp; Practice</p>
+          <h2 id="activities-heading" class="section-title">Academic Activities &amp; Projects</h2>
+          <p class="section-subtitle">
+            Hands-on programming repositories, collaborative coding workflows, and continuous problem-solving practice.
+          </p>
+        </div>
+
+        <div class="activities-grid">
+          <!-- Activity 1 -->
+          <article class="activity-card">
+            <div class="activity-top">
+              <span class="activity-badge">Activity 01</span>
+              <span class="activity-type">Repository</span>
+            </div>
+            <h3 class="activity-title">Hello World Repository</h3>
+            <p class="activity-desc">
+              Created a basic programming repository on GitHub as part of my initial programming and development practice.
+            </p>
+            <div class="tag-row">
+              <span class="tag">GitHub</span>
+              <span class="tag">Git Basics</span>
+              <span class="tag">Foundations</span>
+            </div>
+            <div class="activity-footer">
+              <span class="activity-note">GitHub Repository &bull; Initial programming practice</span>
+            </div>
+          </article>
+
+          <!-- Activity 2 -->
+          <article class="activity-card">
+            <div class="activity-top">
+              <span class="activity-badge">Activity 02</span>
+              <span class="activity-type">Collaboration</span>
+            </div>
+            <h3 class="activity-title">Pair Programming Collaboration</h3>
+            <p class="activity-desc">
+              Participated in a pair-programming activity to understand collaborative development, teamwork, and sharing code using Git and GitHub.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Pair Programming</span>
+              <span class="tag">Teamwork</span>
+              <span class="tag">Git &amp; GitHub</span>
+            </div>
+            <div class="activity-footer">
+              <span class="activity-note">GitHub Collaboration &bull; Team workflow &amp; code sharing</span>
+            </div>
+          </article>
+
+          <!-- Activity 3 -->
+          <article class="activity-card">
+            <div class="activity-top">
+              <span class="activity-badge">Activity 03</span>
+              <span class="activity-type">Tooling &amp; Workflow</span>
+            </div>
+            <h3 class="activity-title">GitLens and Live Share</h3>
+            <p class="activity-desc">
+              Explored GitLens and Visual Studio Code Live Share to understand version control, code history, and real-time collaborative programming.
+            </p>
+            <div class="tag-row">
+              <span class="tag">VS Code</span>
+              <span class="tag">GitLens</span>
+              <span class="tag">Live Share</span>
+            </div>
+            <div class="activity-footer">
+              <span class="activity-note">VS Code Workflow &bull; Version control &amp; real-time collaboration</span>
+            </div>
+          </article>
+
+          <!-- Activity 4 -->
+          <article class="activity-card">
+            <div class="activity-top">
+              <span class="activity-badge">Activity 04</span>
+              <span class="activity-type">Problem Solving</span>
+            </div>
+            <h3 class="activity-title">LeetCode Practice Repository</h3>
+            <p class="activity-desc">
+              Created a GitHub repository to maintain programming solutions and document my problem-solving progress through LeetCode challenges.
+            </p>
+            <div class="tag-row">
+              <span class="tag">LeetCode</span>
+              <span class="tag">Algorithms</span>
+              <span class="tag">GitHub</span>
+            </div>
+            <div class="activity-footer">
+              <span class="activity-note">GitHub Repository &bull; LeetCode solutions &amp; progress log</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="section section-alt" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">03 / Capabilities</p>
+          <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            Languages, web technologies, developer tools, and core engineering competencies.
+          </p>
+        </div>
+
+        <div class="skills-filter" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-filter="languages" role="tab" aria-selected="false">Languages</button>
+          <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web &amp; Database</button>
+          <button type="button" class="filter-btn" data-filter="tools" role="tab" aria-selected="false">Tools &amp; Core</button>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card" data-category="languages">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Programming Languages</h3>
+            </div>
+            <ul class="skill-list">
+              <li>C</li>
+              <li>Java</li>
+              <li>Python</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="web">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">&#127760;</span>
+              <h3>Web Development</h3>
+            </div>
+            <ul class="skill-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript <span class="skill-level">(beginner)</span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="tools">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">&#9881;</span>
+              <h3>Tools</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Visual Studio Code</li>
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>GitLens</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="web">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">&#128451;</span>
+              <h3>Database</h3>
+            </div>
+            <ul class="skill-list">
+              <li>MySQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card-wide" data-category="tools">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">&#129513;</span>
+              <h3>Other Skills</h3>
+            </div>
+            <ul class="skill-list skill-list-inline">
+              <li>Problem-solving</li>
+              <li>Debugging</li>
+              <li>Teamwork</li>
+              <li>Algorithmic thinking</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career and Learning Goals -->
+    <section id="goals" class="section" aria-labelledby="goals-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">04 / Roadmap</p>
+          <h2 id="goals-heading" class="section-title">Career &amp; Learning Goals</h2>
+        </div>
+
+        <div class="goals-grid">
+          <article class="goal-card">
+            <span class="goal-step">Focus 01</span>
+            <h3>Technical Mastery &amp; Practical Engineering</h3>
+            <p>
+              My goal is to become a skilled software developer with strong programming and problem-solving abilities. I want to improve my knowledge of data structures, algorithms, web development, and software engineering while building practical projects that demonstrate my technical capabilities.
+            </p>
+          </article>
+
+          <article class="goal-card">
+            <span class="goal-step">Focus 02</span>
+            <h3>GitHub Portfolio &amp; Career Readiness</h3>
+            <p>
+              I also aim to develop a strong GitHub portfolio and prepare myself for internships and future placement opportunities.
+            </p>
+            <ul class="goal-checklist">
+              <li>Strengthen Data Structures &amp; Algorithms</li>
+              <li>Build practical web &amp; software projects</li>
+              <li>Maintain an active, well-documented GitHub portfolio</li>
+              <li>Prepare for internships &amp; campus placements</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-name">Zaman Inam</p>
+        <p class="footer-meta">B.Tech CSE (3rd Semester) &bull; REVA University</p>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="footer-nav-btn" data-scroll-target="about">About</button>
+        <button type="button" class="footer-nav-btn" data-scroll-target="activities">Activities</button>
+        <button type="button" class="footer-nav-btn" data-scroll-target="skills">Skills</button>
+        <button type="button" class="footer-nav-btn" data-scroll-target="goals">Goals</button>
+        <button type="button" class="footer-nav-btn" data-scroll-target="top">Back to top &uarr;</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
